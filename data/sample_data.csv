@@ -1,0 +1,11 @@
+customer_id,email,purchase_frequency,monetary_value,recency_days,engagement_score,customer_tenure_days,previous_churn_flag
+1,john@email.com,12,2500,5,0.85,730,0
+2,jane@email.com,3,450,60,0.35,180,0
+3,mike@email.com,25,8500,2,0.95,1095,0
+4,sarah@email.com,8,1800,45,0.65,365,1
+5,alex@email.com,1,200,90,0.15,30,1
+6,emma@email.com,18,6200,10,0.88,550,0
+7,david@email.com,5,950,70,0.42,220,0
+8,lisa@email.com,30,12500,1,0.99,1460,0
+9,james@email.com,2,380,120,0.20,60,1
+10,maria@email.com,14,4100,8,0.82,800,0
